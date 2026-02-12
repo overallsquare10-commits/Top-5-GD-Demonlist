@@ -1,0 +1,1 @@
+First, Open Demonlist Top 5.html. It is as simple as that! Then you get to see the top 5 Gd levels. Alright, bye now.
